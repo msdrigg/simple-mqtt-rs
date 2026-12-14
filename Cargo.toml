@@ -1,0 +1,22 @@
+[package]
+name = "mqtt-client"
+version = "0.1.0"
+edition = "2024"
+authors = ["Scott Driggers"]
+description = "A Tokio MQTT 3.1.1 client with cancellation-safe reads and caller-controlled keepalive"
+repository = "https://github.com/msdrigg/mqtt-client"
+publish = false
+
+[dependencies]
+anyhow = "1"
+bytes = "1"
+mqtt-protocol = "0.12"
+native-tls = "0.2"
+thiserror = "2"
+tokio = { version = "1.41", features = ["io-util", "net", "time"] }
+tokio-native-tls = "0.3"
+tracing = "0.1"
+uuid = { version = "1.6", features = ["v4"] }
+
+[dev-dependencies]
+tokio = { version = "1.41", features = ["rt", "macros"] }
