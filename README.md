@@ -1,4 +1,4 @@
-# mqtt-client
+# simple-mqtt-rs
 
 A small MQTT 3.1.1 client for Rust services that already have a Tokio event loop.
 One task owns the connection. It can wait for a message, send a ping on a timer,
@@ -27,11 +27,11 @@ byte boundary of a sample publication and checks the result.
 
 ## A single task
 
-Add the private Git dependency and enable a Tokio runtime in your application.
+Add the Git dependency and enable a Tokio runtime in your application.
 
 ```toml
 [dependencies]
-mqtt-client = { git = "https://github.com/msdrigg/mqtt-client.git" }
+mqtt-client = { git = "https://github.com/msdrigg/simple-mqtt-rs.git" }
 tokio = { version = "1", features = ["macros", "rt", "time"] }
 ```
 
